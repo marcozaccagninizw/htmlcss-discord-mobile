@@ -29,6 +29,13 @@
     line-height: 1;
 }
 
-.button {
+.button-section {
     display: block;
+    text-align: center;
+
+}
+
+.button {
+    display: flex;
+
 }

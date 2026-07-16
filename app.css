@@ -7,6 +7,7 @@
 
 .body {
     background-color: #191d7b;
+
 }
 
 .Header img {
@@ -53,4 +54,22 @@
     height: 50px;
     border-radius: 17px;
     font-size: medium;
+}
+
+
+.Cards {
+
+    justify-items: center;
+}
+
+.Card {
+    background-color: #5b62cd;
+    height: 200px;
+    width: 300px;
+
+
+}
+
+.img1 {
+    max-width: 100%
 }

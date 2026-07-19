@@ -22,7 +22,7 @@
 }
 
 .H1-text {
-
+    margin-bottom: 20px;
     font-family: "Sigmar";
     color: #fff;
     text-align: center;
@@ -58,18 +58,39 @@
 
 
 .Cards {
-
+    align-items: center;
     justify-items: center;
 }
 
 .Card {
+    margin-top: 90px;
+    margin-bottom: 50px;
     background-color: #5b62cd;
-    height: 200px;
-    width: 300px;
-
+    height: 590px;
+    width: 340px;
+    border-radius: 17px;
 
 }
 
-.img1 {
+.H2-text {
+
+    margin-left: 20px;
+    padding-top: 70px;
+    font-family: "Sigmar";
+    color: #fff;
+    font-weight: 500;
+    line-height: 1
+}
+
+.Card-text {
+    margin: 20px 20px 20px;
+    color: #fff;
+
+}
+
+.img {
+
+    padding: 0px 20px 0px;
+    border-radius: 35px;
     max-width: 100%
 }
